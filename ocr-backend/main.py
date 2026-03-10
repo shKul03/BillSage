@@ -25,7 +25,7 @@ print(f"✅ Storage initialized at: {UPLOAD_DIR}")
 # -------------------------------------------------------------------
 # CONFIG
 # -------------------------------------------------------------------
-OTHER_BACKEND_URL = "http://localhost:8001/process"
+OTHER_BACKEND_URL = "https://bill-sage-extractor.calmforest-f1df49a4.centralindia.azurecontainerapps.io/process"
 
 # Teams
 TEAMS_APP_ID = config.TEAMS_APP_ID
