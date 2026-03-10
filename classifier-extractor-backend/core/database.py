@@ -11,8 +11,9 @@ from core.config import settings
 # Create SQLAlchemy engine
 engine = create_engine(
     settings.DATABASE_URL,
-    pool_pre_ping=True,  # Verify connections before using
-    echo=settings.DEBUG   # Log SQL queries in debug mode
+    pool_pre_ping=True,
+    echo=settings.DEBUG,
+    connect_args={"check_same_thread": False} if "sqlite" in settings.DATABASE_URL else {}
 )
 
 # Session factory
